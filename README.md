@@ -26,7 +26,7 @@ Add this to `~/.gemini/config/mcp_config.json` (or `.agents/mcp_config.json` in 
 }
 ```
 
-## Cursor and other MCP clients
+## Grok Build and other MCP clients
 
 Use the server URL `https://uxmachine.app/mcp`, or the `mcp.json` in this repository.
 
